@@ -1,0 +1,36 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "secondary-p": [
+        "task::Spawn",
+        { "task_name": "file_finder", "reveal_target": "center" }
+      ]
+    }
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "secondary-shift-f": [
+        "task::Spawn",
+        { "task_name": "find_in_files", "reveal_target": "center" }
+      ]
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "secondary-shift-f": [
+        "task::Spawn",
+        { "task_name": "find_in_files", "reveal_target": "center" }
+      ]
+    }
+  }
+]

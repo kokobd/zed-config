@@ -1,0 +1,115 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "disable_ai": true,
+  "restore_on_startup": "launchpad",
+  "auto_install_extensions": {
+    "haskell": true,
+    "nix": true,
+    "ruby": true,
+    "toml": true,
+    "catppuccin": true,
+    "html": true,
+    "astro": true,
+    "nu": true,
+    "elm": true,
+    "opentofu": true,
+  },
+  "tabs": {
+    "file_icons": false,
+    "git_status": false,
+  },
+  "terminal": {
+    "toolbar": {
+      "breadcrumbs": false,
+    },
+    "shell": {
+      "with_arguments": {
+        "program": "/opt/homebrew/bin/nu",
+        "args": [],
+      },
+    },
+  },
+  "project_panel": {
+    "hide_gitignore": false,
+  },
+  "buffer_font_features": {
+    "calt": false,
+  },
+  "use_autoclose": false,
+  "show_wrap_guides": true,
+  "format_on_save": "off",
+  "languages": {
+    "Nix": {
+      "enable_language_server": true,
+      "formatter": {
+        "external": {
+          "command": "nixfmt",
+          "arguments": ["--filename", "{buffer_path}"],
+        },
+      },
+    },
+    "Haskell": {
+      "enable_language_server": false,
+      "formatter": {
+        "external": {
+          "command": "ormolu",
+          "arguments": ["--stdin-input-file", "{buffer_path}"],
+        },
+      },
+    },
+    "Cabal": {
+      "formatter": {
+        "external": {
+          "command": "cabal-fmt",
+          "arguments": ["--cabal-file", "{buffer_path}"],
+        },
+      },
+    },
+  },
+  "vim_mode": true,
+  "auto_indent_on_paste": false,
+  "telemetry": {
+    "diagnostics": true,
+    "metrics": true,
+  },
+  "base_keymap": "VSCode",
+  "preview_tabs": {
+    "enabled": false,
+  },
+  "tab_bar": {
+    "show": true,
+  },
+  "search": {
+    "include_ignored": true,
+  },
+  "scroll_sensitivity": 2.0,
+  "gutter": {
+    "line_numbers": true,
+  },
+  "minimap": {
+    "show": "never",
+  },
+  "cursor_shape": "bar",
+  "show_whitespaces": "all",
+  "show_edit_predictions": false,
+  "wrap_guides": [80, 120],
+  "soft_wrap": "none",
+  "hard_tabs": false,
+  "auto_indent": false,
+  "tab_size": 2,
+  "icon_theme": "Zed (Default)",
+  "ui_font_size": 16,
+  "buffer_font_size": 12.0,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Catppuccin Mocha",
+  },
+}
